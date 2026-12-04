@@ -30,6 +30,10 @@ A log only shows up here after I've made a video about it.
 
 ## Build logs
 
+### website
+
+- [The answers moved to the top of every page, and a map of the searches where my own pages compete](website/2026-12-01-answers-at-the-top-and-a-map-of-competing-pages.md) (2026-12-01, shipped)
+
 ### competitor-intel
 
 - [Two competitor collectors, one shared list and one weekly analyst](competitor-intel/2026-11-09-two-collectors-one-list-one-analyst.md) (2026-11-09, shipped)
