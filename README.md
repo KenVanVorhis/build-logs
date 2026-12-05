@@ -32,6 +32,7 @@ A log only shows up here after I've made a video about it.
 
 ### website
 
+- [103 make-in-a-city pages built, written, linked and published in one day](website/2026-12-03-103-make-in-a-city-pages-in-one-day.md) (2026-12-03, shipped)
 - [The answers moved to the top of every page, and a map of the searches where my own pages compete](website/2026-12-01-answers-at-the-top-and-a-map-of-competing-pages.md) (2026-12-01, shipped)
 
 ### competitor-intel
