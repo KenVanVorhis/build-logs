@@ -30,6 +30,10 @@ A log only shows up here after I've made a video about it.
 
 ## Build logs
 
+### google-workspace
+
+- [One Google login split into an account for each brand, inside one Workspace](google-workspace/2026-12-06-one-login-split-into-an-account-for-each-brand.md) (2026-12-06, shipped)
+
 ### website
 
 - [103 make-in-a-city pages built, written, linked and published in one day](website/2026-12-03-103-make-in-a-city-pages-in-one-day.md) (2026-12-03, shipped)
