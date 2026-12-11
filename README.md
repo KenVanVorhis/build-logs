@@ -27,6 +27,8 @@ A log only shows up here after I've made a video about it.
 - YouTube: the video for each build
 - LinkedIn: an article on the concept
 - X: an article on how it was built ([@KenVanVorhis](https://x.com/KenVanVorhis))
+- Claude: the public artifacts I've published from these builds ([claude.ai/u/kenvanvorhis](https://claude.ai/u/kenvanvorhis))
+- Website: who I am and everything in one place ([kenvanvorhis.com](https://kenvanvorhis.com))
 
 ## Build logs
 
